@@ -1,6 +1,6 @@
 # Mohamed Ibrahim Ahmed
 
-**Founder & CTO at OfinTech · Riyadh, Saudi Arabia**
+**Founder & CTO at OfinTech **
 
 I build financial software around a question every accountant asks: **“Where did that number come from?”**
 
