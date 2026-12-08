@@ -1,41 +1,58 @@
-# Mohamed Ibrahim Ahmed
+<h1 align="center">Mohamed Ibrahim Ahmed</h1>
 
-**Founder & CTO at OfinTech **
+<p align="center">
+  <strong>Founder & CTO at OfinTech</strong><br>
+  Financial AI · Open Banking · Cloud Native Engineering<br>
+  
+</p>
 
-I build financial software around a question every accountant asks: **“Where did that number come from?”**
+<p align="center">
+  <a href="https://ofintech.ai/"><img alt="Try OfinTech Desk" src="https://img.shields.io/badge/Try_OfinTech_Desk-0F766E?style=for-the-badge"></a>
+  <a href="https://github.com/OfinTech/ofinTech-Dask"><img alt="Explore the source code" src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/aytkun/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+</p>
 
-My background is in DevOps and platform engineering. Today, I lead engineering at OfinTech, where I work on open banking, ERP integrations, and self-hosted AI for finance teams.
+---
 
-[OfinTech Desk](https://github.com/OfinTech/ofinTech-Dask) · [Live demo](https://ofintech.ai/) · [LinkedIn](https://www.linkedin.com/in/aytkun/)
+My background is in DevOps and platform engineering. Today I lead engineering at **OfinTech**, connecting bank data with accounting systems and building AI tools for the people who close the books.
 
-## What I’m building
+The question that shaped my work on financial AI came from a familiar moment: someone points to a number in a report and asks, **“Where did that come from?”** I want the person answering to be able to open the calculation and show the entries.
 
-**OfinTech Desk** is an open-source AI workspace for finance and accounting teams. We made one engineering decision early: code calculates the figures from the company’s books, and the model explains them. An accountant can follow a number back to the calculation and the entries behind it.
+## Featured project · OfinTech Desk
 
-| Capability | What it helps a finance team do |
+**[OfinTech Desk](https://github.com/OfinTech/ofinTech-Dask)** is an open-source AI workspace for finance teams. Code calculates the figures from the company’s books. The model explains the results. That division of work lets an accountant check an answer all the way back to its source.
+
+| Inside Desk | A question it helps answer |
 | --- | --- |
-| **Ask Your Finance** | Ask a question in plain language and follow the answer back to the books. |
-| **Autonomous Reconciliation** | Match bank statement lines against ledger entries and bring ambiguous matches to an accountant for review. |
-| **Financial Intelligence** | Investigate changes in cash flow and understand which transactions drove them. |
+| **Ask Your Finance** | What did we spend last month, and which entries make up the total? |
+| **Autonomous Reconciliation** | Which statement lines match the ledger, and which ones need my judgment? |
+| **Financial Intelligence** | Why did cash fall this month, and which transactions explain the change? |
 
-## Languages & technologies
+**Try it yourself:** Open the [demo company](https://ofintech.ai/) and ask *“What were our largest expenses last month?”* Pick one figure and follow it back to the books.
 
-| Area | Tools I work with | How I use them |
-| --- | --- | --- |
-| **Programming languages** | Python, TypeScript, JavaScript, SQL | Build financial calculations, APIs, interactive workspaces, and ledger queries. |
-| **Application engineering** | FastAPI, React, Node.js | Connect the finance engine to the interfaces accountants use every day. |
-| **Data & AI** | PostgreSQL, pgvector, Redis, vLLM | Store financial records, retrieve supporting context, and serve models on private infrastructure. |
-| **Cloud Native & DevOps** | Docker, Kubernetes, Oracle Cloud Infrastructure (OCI), Oracle Kubernetes Engine (OKE) | Package services into containers and manage their deployment on Kubernetes. |
-| **Financial systems** | Open banking APIs, Odoo, ERP integrations | Connect bank transactions with the accounting records needed to reconcile them. |
+## Engineering stack
 
-## Engineering questions I care about
+<img src="https://skillicons.dev/icons?i=python,ts,js,react,fastapi,postgres,docker,kubernetes&perline=4" alt="Python, TypeScript, JavaScript, React, FastAPI, PostgreSQL, Docker and Kubernetes" width="220">
 
-- **Traceability** — Can an accountant reproduce a reported figure from the underlying entries?
-- **Permissions** — When an AI tool queries a ledger, does it respect the same workspace and user permissions as the application?
-- **Reliability** — If an import stops halfway through, can it resume without duplicating transactions?
+| Area | Technologies I work with |
+| --- | --- |
+| **Programming languages** | Python · TypeScript · JavaScript · SQL |
+| **Applications & APIs** | FastAPI · Node.js · React |
+| **Data & self-hosted AI** | PostgreSQL · pgvector · Redis · vLLM |
+| **Cloud Native** | Docker · Kubernetes · Oracle Cloud Infrastructure (OCI) · Oracle Kubernetes Engine (OKE) |
+| **Financial integrations** | Open banking APIs · Odoo · Bank-to-ERP reconciliation |
 
-## Work with me
+<details>
+<summary><strong>Three questions I ask in an engineering review</strong></summary>
 
-If you build ERP connectors, operate self-hosted AI, or spend month-end untangling reconciliation exceptions, I’d like to hear from you. A synthetic example of a statement line, its ledger entry, and the match you expected is a great way to start a technical discussion.
+- **Data integrity** — If a bank import stops halfway through, can we retry it without recording a transaction twice?
+- **Access control** — If an accountant cannot open a ledger in the UI, what happens when they ask the AI about it?
+- **Traceability** — Six months after a report is generated, can someone still explain how we arrived at the number?
 
-[Explore the source](https://github.com/OfinTech/ofinTech-Dask) · [Open an issue](https://github.com/OfinTech/ofinTech-Dask/issues) · [Connect on LinkedIn](https://www.linkedin.com/in/aytkun/)
+</details>
+
+## Build with me
+
+One problem I’d love to compare notes on is **reconciliation that looks obvious to an accountant but ambiguous to software**. Think of one payout that settles several invoices after fees. What evidence tells you it’s a match?
+
+If you’ve worked through a case like that, [open a Desk issue](https://github.com/OfinTech/ofinTech-Dask/issues) with a synthetic example, or [find me on LinkedIn](https://www.linkedin.com/in/aytkun/).
